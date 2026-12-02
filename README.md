@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header" alt="Header banner" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Mohamed Elamine</h1>
 <h3 align="center">Full Stack Developer · Master MIAGE student at Université de Lille</h3>
 
@@ -25,22 +29,3 @@
     <img src="https://skillicons.dev/icons?i=java,python,ts,js,spring,django,fastapi,react,postgres,mysql,docker,githubactions,git,linux,postman&perline=8" alt="Skills" />
   </a>
 </p>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amiineee863&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiineee863&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=amiineee863&theme=transparent&hide_border=true" alt="GitHub streak" />
-</p>
-
-### 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amiineee863/amiineee863/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amiineee863/amiineee863/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/amiineee863/amiineee863/output/github-snake.svg" />
-</picture>
