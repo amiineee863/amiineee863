@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-elamine-hadj-ali-a87a22268/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hadjali.mohamed.elamine@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=amiineee863&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <a href="https://amiineee863.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -19,7 +19,8 @@
 - 💻 I build full stack apps with **Spring Boot**, **Django** and **FastAPI** on the backend and **React + TypeScript** on the frontend
 - 🔭 Currently working on **StaffUp**, a staffing platform with AI-powered skill matching
 - 🌱 Currently learning **DevOps**: containers, CI/CD and cloud
-- 👯 Open to **internships** and **collaborations**
+- 💼 **Looking for an internship starting April 2027**
+- 🌐 Check out my [portfolio](https://amiineee863.github.io/portfolio/)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-elamine-hadj-ali-a87a22268/) or by [email](mailto:hadjali.mohamed.elamine@gmail.com)
 
 ### 🛠️ Languages & Tools
