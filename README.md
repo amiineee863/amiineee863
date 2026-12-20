@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header" alt="Header banner" width="100%" />
-</p>
+
 
 <h1 align="center">Hi, I'm Mohamed Elamine</h1>
 <h3 align="center">Full Stack Developer · Master MIAGE student at Université de Lille</h3>
