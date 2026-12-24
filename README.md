@@ -1,7 +1,7 @@
 
 
 <h1 align="center">Hi, I'm Mohamed Elamine</h1>
-<h3 align="center">Full Stack Developer · Master MIAGE student at Université de Lille</h3>
+<h3 align="center">Software engineer · Master MIAGE student at Université de Lille</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-elamine-hadj-ali-a87a22268/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,9 +15,8 @@
 
 - Studying for a **Master MIAGE** at **Université de Lille**, France 🇫🇷
 - I build full stack apps with **Spring Boot**, **Django** and **FastAPI** on the backend and **React + TypeScript** on the frontend
-- Currently working on **StaffUp**, a staffing platform with AI-powered skill matching
 - Currently learning **DevOps**: containers, CI/CD and cloud
-- **Looking for an internship starting April 2027**
+- **Looking for an internship, I'm available from February 2027**
 - Check out my [portfolio](https://amiineee863.github.io/portfolio/)
 - Reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-elamine-hadj-ali-a87a22268/) or by [email](mailto:hadjali.mohamed.elamine@gmail.com)
 
